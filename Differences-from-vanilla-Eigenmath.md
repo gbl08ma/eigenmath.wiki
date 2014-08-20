@@ -21,7 +21,8 @@ Output is pretty-printed when possible:
   - fractions;
   - roots (that is, anything with exponent `1/n` where n is an integer >= 1);
   - exponents;
-  - parentheses (made tall enough to accomodate the content).
+  - parentheses (made tall enough to accomodate the content);
+  - Symbols named as Greek letters, are printed as Greek letters ("pi" shows as π, "Gamma" shows as Γ, "gamma" shows as γ, "beta" as β, and so on).
 
 Floating-point output shows with 10 significant digits (same as Casio's math system) instead of the usual 6.
 
