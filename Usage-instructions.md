@@ -1,4 +1,4 @@
-Note that this kind-of-tutorial focuses on how to use the user interface and features specific to this port, and not Eigenmath in general. For detailed instructions on how to input commands, what functions do and how results are presented, the [Eigenmath manual](http://gweigt.net/Eigenmath.html) will serve you better.
+Note that this kind-of-tutorial focuses on how to use the user interface and features specific to this port, and not Eigenmath in general. For detailed instructions on how to input commands, what functions do and how results are presented, the [Eigenmath manual](http://www.planet-casio.com/files/commentaires/Eigenmath-53433-0.pdf) will serve you better.
 
 The first time you select Eigenmath from the calculator's Main Menu, you'll see a screen with the text "Welcome to Eigenmath", "To see more options, press Shift then Menu", with a blue arrow below, a vertical line after it and a otherwise empty line.
 
