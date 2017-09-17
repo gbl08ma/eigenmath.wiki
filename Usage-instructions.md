@@ -8,7 +8,7 @@ The blue arrow is meant to indicate a command entry line (where you'll type what
 
 ### Basic Operation
 
-If this is your first time using Eigenmath, you should see the [Eigenmath manual](http://gweigt.net/Eigenmath.html). Everything except instructions related to the user interface (which is considerably different in the desktop versions) will apply to this port. Because of this, you should give it a quick read.
+If this is your first time using Eigenmath, you should see the [Eigenmath manual](http://www.planet-casio.com/files/commentaires/Eigenmath-53433-0.pdf). Everything except instructions related to the user interface (which is considerably different in the desktop versions) will apply to this port. Because of this, you should give it a quick read.
 
 You can use Eigenmath as a simple calculator - type 2+3 then press [EXE], the result will appear along with another line for command entry:
 
@@ -138,7 +138,7 @@ If you want to quickly insert, for example, `rationalize(`, press, from the cons
 
 ### Graph plotting
 
-If you have used Eigenmath before, telling you that the `draw` command is supported should be enough to get you going. If not, then you should read the [relevant Eigenmath manual section](http://gweigt.net/Eigenmath.html#x1-90001.7).
+If you have used Eigenmath before, telling you that the `draw` command is supported should be enough to get you going. If not, then you should read the [relevant Eigenmath manual section](http://www.planet-casio.com/files/commentaires/Eigenmath-53433-0.pdf).
 
 To demonstrate the feature, start by executing `draw(x^2-2)`. After a waiting period, the graph for the expression y=x^2-2 should appear:
 
